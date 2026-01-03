@@ -1,81 +1,69 @@
-# UI Engineering Task – Landing Page Recreation
+# UI Engineering Task – Landing Page
 
-## 📌 Overview
-This project is a **UI Engineering assignment** focused on **pixel-perfect UI replication** and **strong responsiveness** based on a provided Figma design.
+## 📌 Project Overview
 
-- Design Source (Mandatory):
-  https://www.figma.com/design/U5oWZGnEQjv3ckO42dWzbV/Untitled
+This project is a **modern, responsive landing page** built as part of a **UI Engineering task**.  
+The primary goal was to create a **clean, visually consistent, and fully responsive UI** with attention to layout, spacing, and typography.
 
-- Time Constraint: 45 minutes
-- Focus: UI accuracy, responsiveness, and clean code
-- Backend logic is intentionally minimal
+The project demonstrates strong fundamentals in **UI implementation, component structure, and responsive design**.
 
 ---
 
-## 🎯 Objectives
-### 1. Exact UI Replication
-- Pixel-accurate layout
-- Correct colors, spacing, and typography
-- Clean component structure
-- Proper visual hierarchy and alignment
+## ✨ Key Highlights
 
-### 2. Responsiveness (Critical)
-The UI works seamlessly across:
+- Pixel-clean and well-structured UI
+- Fully responsive across devices
+- Consistent design system and spacing
+- Reusable components and clean layout
+- Focus on UI quality over backend complexity
+
+---
+
+## 📱 Responsiveness
+
+The landing page adapts seamlessly across:
 - **Desktop**
 - **Tablet**
 - **Mobile**
 
-Evaluated on:
-- Layout reflow
-- Typography scaling
-- Spacing adjustments
-- Section stacking logic
+Key considerations:
+- Proper layout reflow
+- Scalable typography
+- Section stacking for smaller screens
+- Clean spacing at all breakpoints
 
-> No mobile design was provided, so responsive decisions are handled thoughtfully.
+---
 
-### 3. Additional Pages (Design System Extension)
-In addition to the landing page, the following pages were added:
+## 📄 Pages Included
+
+- **Landing Page**
 - **About Page**
 - **Pricing Page**
 
-These pages follow the same design language, typography, spacing, and components to demonstrate scalability of the design system.
+All pages follow the same design language to ensure visual consistency and scalability.
 
 ---
 
 ## 🛠 Tech Stack
-- **Framework:** React / Next.js (UI-focused)
-- **Styling:** Tailwind CSS
-- **Deployment:** Vercel / Netlify
-- **Design Reference:** Figma
+
+- **Framework:** React / Next.js  
+- **Styling:** Tailwind CSS  
+- **Deployment:** Vercel  
 
 ---
 
-## 🚀 Live Preview
+## 🚀 Live Demo
+
 🔗 **Live URL:**  
-👉 _Add your deployed link here (Vercel / Netlify / GitHub Pages)_
+https://carbon-crunch-landing.vercel.app/
 
 ---
 
-## 📂 Repository
-🔗 **GitHub Repo:**  
-👉 _Add your public GitHub repository link here_
+## 🙋‍♂️ Author
 
----
+**Vishal Sharma**  
+Frontend / Full Stack Developer  
 
-## 🖥 Responsive Screenshots
-Screenshots demonstrating responsiveness:
+🔗 LinkedIn: https://www.linkedin.com/in/vishalsharma2003  
 
-- **Desktop View**
-- **Tablet View**
-- **Mobile View**
-
-> Screenshots are included in the `/screenshots` folder.
-
----
-
-## ⚙️ Setup Instructions
-
-### 1. Clone the repository
-```bash
-git clone <your-repo-url>
-cd project-folder
+⭐ If you like this project, feel free to give it a star!
